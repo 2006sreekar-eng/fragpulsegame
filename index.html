@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FragPulse | Multiplayer Aim Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>FRAGPULSE</h1>
+        
+        <div id="setup-screen" class="screen">
+            <input type="text" id="username-input" placeholder="Enter Username" maxlength="15">
+            <button id="start-btn">Start Game</button>
+        </div>
+
+        <div id="countdown-screen" class="screen hidden">
+            <div id="countdown-number">3</div>
+        </div>
+
+        <div id="arena-screen" class="screen hidden">
+            <div class="stats-bar">
+                <div>Score: <span id="score-val">0</span></div>
+                <div>Hits: <span id="hits-val">0</span></div>
+                <div>Misses: <span id="misses-val">0</span></div>
+            </div>
+            <div id="target-container"></div>
+        </div>
+
+        <div class="leaderboard-container">
+            <h2>Global Leaderboard</h2>
+            <div class="leaderboard-header">
+                <span>Rank</span>
+                <span>Player</span>
+                <span>Score</span>
+                <span>Accuracy</span>
+                <span>Reaction</span>
+            </div>
+            <div id="leaderboard-display">
+                <div class="no-scores">Connecting to live leaderboard...</div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
